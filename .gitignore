@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.uv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node.js
+node_modules/
+dist/
+.vite/
+
+# Claude
+.claude/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 中间产物
+*.log

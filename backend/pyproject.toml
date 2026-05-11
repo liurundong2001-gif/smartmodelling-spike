@@ -1,0 +1,27 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.136.1",
+    "gempy[full]>=2025.2.0",
+    "gstools>=1.7.0",
+    "jupyter>=1.1.1",
+    "lasio>=0.32",
+    "matplotlib>=3.10.9",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "pyarrow>=24.0.0",
+    "pydantic>=2.13.3",
+    "pyvista[all]>=0.47.3",
+    "resqpy>=1.6.2",
+    "scikit-gstat>=1.0.23",
+    "scipy>=1.17.1",
+    "segyio>=1.9.14",
+    "torch>=2.11.0",
+    "uvicorn[standard]>=0.46.0",
+    "websockets>=16.0",
+    "xtgeo>=4.21.0",
+]
